@@ -1,0 +1,12 @@
+[
+  {
+    "id": "dba8124b",
+    "course_code": "MK101",
+    "day": "Monday",
+    "start_time": "13:00",
+    "end_time": "15:00",
+    "room": "S605",
+    "lecturer": "Ms. Linear Alg",
+    "type": "Class"
+  }
+]

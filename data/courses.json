@@ -1,0 +1,114 @@
+[
+  {
+    "code": "MK101",
+    "name": "Calculus 1",
+    "credits": 3,
+    "semester": 1,
+    "grade": null,
+    "score": null
+  },
+  {
+    "code": "MK102",
+    "name": "Discrete Mathematics 1",
+    "credits": 3,
+    "semester": 1,
+    "grade": null,
+    "score": null
+  },
+  {
+    "code": "MK103",
+    "name": "Programming Foundation 1",
+    "credits": 3,
+    "semester": 1,
+    "grade": null,
+    "score": null
+  },
+  {
+    "code": "MK104",
+    "name": "Introduction to Digital Systems",
+    "credits": 3,
+    "semester": 1,
+    "grade": null,
+    "score": null
+  },
+  {
+    "code": "MK201",
+    "name": "Linear Algebra",
+    "credits": 3,
+    "semester": 2,
+    "grade": null,
+    "score": null
+  },
+  {
+    "code": "MK202",
+    "name": "Programming Foundation 2",
+    "credits": 3,
+    "semester": 2,
+    "grade": null,
+    "score": null
+  },
+  {
+    "code": "MK203",
+    "name": "Discrete Mathematics 2",
+    "credits": 3,
+    "semester": 2,
+    "grade": null,
+    "score": null
+  },
+  {
+    "code": "MK204",
+    "name": "Introduction to Computer Organization",
+    "credits": 3,
+    "semester": 2,
+    "grade": null,
+    "score": null
+  },
+  {
+    "code": "MK301",
+    "name": "Calculus 2",
+    "credits": 3,
+    "semester": 3,
+    "grade": null,
+    "score": null
+  },
+  {
+    "code": "MK302",
+    "name": "Data Structures & Algorithms",
+    "credits": 3,
+    "semester": 3,
+    "grade": null,
+    "score": null
+  },
+  {
+    "code": "MK303",
+    "name": "Statistics & Probability",
+    "credits": 3,
+    "semester": 3,
+    "grade": null,
+    "score": null
+  },
+  {
+    "code": "MK401",
+    "name": "Operating Systems",
+    "credits": 3,
+    "semester": 4,
+    "grade": null,
+    "score": null
+  },
+  {
+    "code": "MK402",
+    "name": "Database Systems",
+    "credits": 3,
+    "semester": 4,
+    "grade": null,
+    "score": null
+  },
+  {
+    "code": "MK403",
+    "name": "Computer Networks",
+    "credits": 3,
+    "semester": 4,
+    "grade": null,
+    "score": null
+  }
+]
